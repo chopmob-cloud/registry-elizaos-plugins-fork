@@ -442,3 +442,13 @@ npm run generate-registry
 ```
 
 The generated file will be `generated-registry.json` and contains the same format as served by the Next.js API, making it easy to switch between the API and static file approaches.
+
+## Related
+
+<!-- related:begin -->
+Forked into the AlgoVoi estate and filed under the **tooling** category — [browse the tooling category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Atooling).
+
+- [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone): The Keystone SDK (L2) on the AlgoVoi substrate (L1): build, govern, run and verify agent actions
+- [`AlgoVoi-Keystone-Connectors`](https://github.com/chopmob-cloud/AlgoVoi-Keystone-Connectors): AlgoVoi Keystone connectors: bind third-party SDK sends to a keystone decision (Apache-2.0)
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): AlgoVoi agentic-payments substrate -- JCS canonicalisation, action_ref, composite trust-query, compliance receipts
+<!-- related:end -->
